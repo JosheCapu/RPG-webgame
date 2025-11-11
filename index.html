@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medieval Fantasy RPG</title>
+  <link rel="stylesheet" href="styling.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>Medieval Fantasy RPG</h1>
+
+    <!-- CLASS SELECTION -->
+    <div id="class-selection" class="screen">
+      <h2>Choose Your Class</h2>
+      <div class="class-buttons">
+        <button id="warrior-btn">⚔️ Warrior</button>
+        <button id="mage-btn">🪄 Mage</button>
+        <button id="rogue-btn">🗡 Rogue</button>
+      </div>
+      <p id="class-description"></p>
+    </div>
+
+    <!-- GAME UI -->
+    <div id="game-ui" class="hidden">
+      <div id="stats-bar">
+        <p id="player-stats"></p>
+      </div>
+
+      <div id="scene">
+        <img id="scene-image" src="images/forest.jpg" alt="Scene" />
+        <p id="story"></p>
+      </div>
+
+      <div id="enemy-stats"></div>
+      <div id="attack-info"></div>
+      <div id="loot"></div>
+
+      <div id="choices"></div>
+
+      <div id="buttons-bar">
+        <button id="inventory-btn">🎒 Inventory</button>
+        <button id="character-btn">🧍 Character</button>
+        <button id="save-btn">💾 Save</button>
+        <button id="reset-btn">🔄 Reset</button>
+      </div>
+    </div>
+
+    <!-- INVENTORY POPUP -->
+    <div id="inventory" class="popup hidden">
+      <h3>Inventory</h3>
+      <ul id="inventory-list"></ul>
+      <button id="close-inventory">Close</button>
+    </div>
+
+    <!-- CHARACTER POPUP -->
+    <div id="character" class="popup hidden">
+      <h3>Character Equipment</h3>
+      <p id="equipment-info"></p>
+      <button id="close-character">Close</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

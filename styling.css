@@ -1,0 +1,126 @@
+body {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  font-family: "Georgia", serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+#game-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #000;
+}
+
+.hidden {
+  display: none;
+}
+
+#scene-image {
+  width: 100%;
+  max-height: 300px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #666;
+}
+
+#buttons-bar {
+  margin-top: 20px;
+}
+
+#stats-bar {
+  background: #333;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Tooltip pattern: stat element wraps tooltip text inside */
+.stat {
+  display: inline-block;
+  margin: 0 8px;
+  position: relative;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+/* Hidden tooltip text */
+.stat .tooltiptext {
+  visibility: hidden;
+  width: 220px;
+  background-color: rgba(0,0,0,0.9);
+  color: #fff;
+  text-align: left;
+  border-radius: 6px;
+  padding: 8px;
+  position: absolute;
+  z-index: 5;
+  bottom: -9999px; /* hide offscreen until positioned */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.18s ease, bottom 0.18s ease;
+  font-size: 13px;
+}
+
+/* Show on hover: place above the stat */
+.stat:hover .tooltiptext {
+  visibility: visible;
+  bottom: calc(100% + 8px);
+  opacity: 1;
+}
+
+/* small arrow */
+.stat .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: rgba(0,0,0,0.9) transparent transparent transparent;
+}
+
+#enemy-stats, #attack-info, #loot {
+  margin-top: 10px;
+}
+
+.popup {
+  background: #222;
+  border: 1px solid #555;
+  padding: 15px;
+  border-radius: 10px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  box-shadow: 0 0 10px #000;
+  z-index: 10;
+}
+
+.class-buttons button {
+  width: 150px;
+  height: 50px;
+  font-size: 16px;
+}
